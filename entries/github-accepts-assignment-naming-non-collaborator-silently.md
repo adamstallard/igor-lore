@@ -10,9 +10,11 @@ conditions:
   prose: When assigning anyone to an issue or pull request.
 provenance:
   - url: https://github.com/adamstallard/igor/commit/ec71667
+    source: github:adamstallard/igor
     author: adamstallard
     at: 2026-09-13
   - url: https://github.com/adamstallard/igor/commit/c8f4115
+    source: github:adamstallard/igor
     author: adamstallard
     at: 2026-09-13
 supersedes: []

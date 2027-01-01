@@ -11,6 +11,7 @@ conditions:
     place while a design document tracks its status in another.
 provenance:
   - url: https://github.com/adamstallard/igor/commit/1535ca6
+    source: github:adamstallard/igor
     author: adamstallard
     at: 2026-09-14
 supersedes: []

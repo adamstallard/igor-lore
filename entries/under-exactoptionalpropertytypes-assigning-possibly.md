@@ -10,6 +10,7 @@ conditions:
   prose: When building an object literal with an optional field whose value may be undefined.
 provenance:
   - url: https://github.com/adamstallard/igor/commit/c9b9b6e
+    source: github:adamstallard/igor
     author: adamstallard
     at: 2026-09-13
 supersedes: []
