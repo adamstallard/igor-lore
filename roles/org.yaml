@@ -23,6 +23,7 @@ commands:
   - "npx openspec validate:*"
   - "git diff:*"
   - "git status:*"
+  - "git rm:*"
   - "tail:*"
   - "head:*"
   - "wc:*"
