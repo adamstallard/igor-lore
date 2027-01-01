@@ -11,6 +11,7 @@ conditions:
     hash-object, anything piped.
 provenance:
   - url: https://github.com/adamstallard/igor/commit/ec71667
+    source: github:adamstallard/igor
     author: adamstallard
     at: 2026-09-13
 supersedes: []

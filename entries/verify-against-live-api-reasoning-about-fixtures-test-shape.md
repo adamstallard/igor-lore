@@ -11,15 +11,19 @@ conditions:
     it silently ignores — and before writing a constant derived from that behaviour.
 provenance:
   - url: https://github.com/adamstallard/igor/commit/c8f4115
+    source: github:adamstallard/igor
     author: adamstallard
     at: 2026-09-14
   - url: https://github.com/adamstallard/igor/commit/1b8aef0
+    source: github:adamstallard/igor
     author: adamstallard
     at: 2026-09-14
   - url: https://github.com/adamstallard/igor/commit/18112e1
+    source: github:adamstallard/igor
     author: adamstallard
     at: 2026-09-14
   - url: https://github.com/adamstallard/igor/commit/188a762
+    source: github:adamstallard/igor
     author: adamstallard
     at: 2026-09-14
 supersedes: []

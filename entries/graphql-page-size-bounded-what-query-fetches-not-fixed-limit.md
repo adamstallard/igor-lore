@@ -10,6 +10,7 @@ conditions:
   prose: When paginating a GitHub GraphQL search that fetches issue or pull request bodies.
 provenance:
   - url: https://github.com/adamstallard/igor/commit/c8f4115
+    source: github:adamstallard/igor
     author: adamstallard
     at: 2026-09-13
 supersedes: []
